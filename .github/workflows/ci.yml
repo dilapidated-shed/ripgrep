@@ -3,7 +3,7 @@ on:
   pull_request:
   push:
     branches:
-    - master
+    - ripgrep
   schedule:
   - cron: '00 01 * * *'
 
